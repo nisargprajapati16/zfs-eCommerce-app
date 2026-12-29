@@ -1,0 +1,10 @@
+{
+  "status": "done",
+  "summary": "Wrote spec.md for ZF-10: 17 requirements with ACs, design, traceability and 3 tasks (backend, frontend, orchestration).",
+  "artifacts": [{"path": ".zerovity/out/spec.md", "type": "spec"}],
+  "tasks": [
+    {"id": "backend", "title": "Backend shared lib and six service skeletons", "paths": ["packages/", "services/", "pyproject.toml", "Makefile"], "details": "R1-R8"},
+    {"id": "frontend", "title": "React frontend skeleton", "paths": ["frontend/"], "details": "R9-R11"},
+    {"id": "orchestration", "title": "Docker, Compose, Nginx gateway, env and docs", "paths": ["docker/", "docker-compose.yml", ".env.example", ".gitignore", ".dockerignore", "scripts/", "README.md"], "details": "R12-R17"}
+  ]
+}
