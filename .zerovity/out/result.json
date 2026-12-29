@@ -1,10 +1,22 @@
 {
-  "status": "done",
-  "summary": "Wrote spec.md for ZF-10: 17 requirements with ACs, design, traceability and 3 tasks (backend, frontend, orchestration).",
-  "artifacts": [{"path": ".zerovity/out/spec.md", "type": "spec"}],
-  "tasks": [
-    {"id": "backend", "title": "Backend shared lib and six service skeletons", "paths": ["packages/", "services/", "pyproject.toml", "Makefile"], "details": "R1-R8"},
-    {"id": "frontend", "title": "React frontend skeleton", "paths": ["frontend/"], "details": "R9-R11"},
-    {"id": "orchestration", "title": "Docker, Compose, Nginx gateway, env and docs", "paths": ["docker/", "docker-compose.yml", ".env.example", ".gitignore", ".dockerignore", "scripts/", "README.md"], "details": "R12-R17"}
-  ]
+  "status": "blocked",
+  "summary": "BUILD not started. The environment denies execution of python3, node and pnpm (permission denied, no interactive approval), so tests and checks cannot be run. No code was written or committed. Docker is also not installed.",
+  "questions": [],
+  "artifacts": [
+    {"path": ".zerovity/out/evidence.md", "type": "evidence"},
+    {"path": ".zerovity/out/validation.log", "type": "log"}
+  ],
+  "evidence": [
+    {"type": "blocker", "command": "python3 -c \"print(1)\"", "logPath": ".zerovity/out/validation.log", "note": "Permission denied: no interactive user response available"}
+  ],
+  "repos": [
+    {"repo": "nisargprajapati16/zfs-eCommerce-app", "changed": false, "validation": "skipped", "logPath": ".zerovity/out/validation.log", "note": "Program execution blocked"}
+  ],
+  "testCoverage": {
+    "run": [],
+    "skipped": [
+      {"test": "all backend, frontend and orchestration checks (AC1-AC17)", "reason": "python3/node/pnpm execution denied by the environment; docker not installed"}
+    ]
+  },
+  "pathsTouched": []
 }
