@@ -1,13 +1,13 @@
 {
   "status": "blocked",
-  "summary": "BUILD not started. The environment denies execution of python3, node and pnpm (permission denied, no interactive approval), so tests and checks cannot be run. No code was written or committed. Docker is also not installed.",
+  "summary": "BUILD not done. The environment denies execution of python3, node and pnpm (permission denied, no interactive approval), re-checked on resume, so tests and repo checks cannot run. No code was written or committed. Docker is also not installed. Needs permission to run python3/pip, node/pnpm and make, then BUILD can be rerun.",
   "questions": [],
   "artifacts": [
     {"path": ".zerovity/out/evidence.md", "type": "evidence"},
     {"path": ".zerovity/out/validation.log", "type": "log"}
   ],
   "evidence": [
-    {"type": "blocker", "command": "python3 -c \"print(1)\"", "logPath": ".zerovity/out/validation.log", "note": "Permission denied: no interactive user response available"}
+    {"type": "blocker", "command": "python3 --version", "logPath": ".zerovity/out/validation.log", "note": "Permission denied: no interactive user response available"}
   ],
   "repos": [
     {"repo": "nisargprajapati16/zfs-eCommerce-app", "changed": false, "validation": "skipped", "logPath": ".zerovity/out/validation.log", "note": "Program execution blocked"}
